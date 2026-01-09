@@ -1,0 +1,5 @@
+n_elements=118
+core_cols_used=atomic_number, symbol, name, period, block, atomic_weight, covalent_radius_pm, density_g_cm3
+core_feature_cols_used=period, block, atomic_weight, covalent_radius_pm, density_g_cm3
+
+no_missing_cols_all=atomic_number, symbol, name, period, block, atomic_weight, covalent_radius_pm, density_g_cm3
